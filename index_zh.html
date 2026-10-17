@@ -1,130 +1,62 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-CN">
   <head>
-    <title>Siting's Anthropology Page</title>
-
-    <style>
-      .card {
-        background-color: white;
-        padding: 20px;
-        border-left: 5px solid #4a5d23;
-        margin-top: 20px;
-      }
-      
-      body {
-        font-family: Georgia, serif;
-        background-color: #f5f1e8;
-        color: #333;
-        max-width: 700px;
-        margin: 50px auto;
-        line-height: 1.6;
-      }
-
-      h1 {
-        color: #4a5d23;
-        font-size: 36px;
-      }
-
-      h2 {
-        margin-top: 40px;
-        color: #7a6f5a;
-      }
-
-      p {
-        font-size: 18px;
-      }
-
-      /* 导航栏的整体样式 */
-      .navbar {
-        background-color: #4a5d23; /* 使用你原本的主题橄榄绿 */
-        padding: 15px 20px;        /* 上下15像素，左右20像素的内边距 */
-        border-radius: 8px;        /* 让边角变得圆润一点，没那么死板 */
-        margin-bottom: 30px;       /* 和下面的标题拉开一点距离 */
-        display: flex;             /* 这是一个魔法属性，能让里面的东西自动横向排列 */
-        gap: 20px;                 /* 让每个链接之间空出20像素的距离 */
-      }
-
-      /* 导航栏里面链接的样式 */
-      .navbar a {
-        color: white;              /* 文字变成白色，在绿底上更清晰 */
-        text-decoration: none;     /* 去掉默认的下划线 */
-        font-weight: bold;         /* 字体加粗 */
-        border-bottom: none;       /* 去掉我们之前给普通链接加的虚线 */
-      }
-
-      /* 当鼠标悬浮在链接上时的效果 */
-      .navbar a:hover {
-        color: #e0d8c3;            /* 鼠标放上去时，变成淡淡的浅米色 */
-      }
-      
-      /* 把语言切换按钮推到导航栏的最右边 */
-      .lang-btn {
-        margin-left: auto; 
-        background-color: #f5f1e8; /* 米白色背景 */
-        color: #4a5d23 !important; /* 绿色文字 */
-        padding: 2px 10px;         /* 让它看起来像个按钮 */
-        border-radius: 4px;        /* 圆角 */
-      }
-      
-      .lang-btn:hover {
-        background-color: #e0d8c3; /* 鼠标放上去变暗一点 */
-      }
-
-      /* 添加响应式设计 */
-      @media (max-width: 768px) {
-        body {
-          margin: 20px;
-          max-width: 100%;
-        }
-
-        h1 {
-          font-size: 28px;
-        }
-
-        p {
-          font-size: 16px;
-        }
-
-        .navbar {
-          flex-direction: column;
-          gap: 10px;
-        }
-      }
-
-    </style>
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>首页 | Justine 的个人作品集</title>
+    <link rel="stylesheet" href="styles.css">
   </head>
+  <body class="home-page">
+    <a class="skip-link" href="#main-content">跳转到正文</a>
+    <header class="site-header">
+      <a class="wordmark" href="index_zh.html">Justine</a>
+      <nav class="navbar" aria-label="主导航">
+        <a href="index_zh.html" class="active" aria-current="page">首页</a>
+        <a href="projects_zh.html">项目</a>
+        <a href="experience_zh.html">经历</a>
+        <a href="about_zh.html">关于我</a>
+        <a href="cv_zh.html">简历</a>
+        <a href="index.html" class="lang-btn" lang="en" hreflang="en">EN</a>
+      </nav>
+    </header>
 
-  <body>
-    <nav class="navbar">
-      
-      <a href="index_zh.html">关于我 </a>
-      <a href="research_zh.html">一些小小的研究 </a>
-      <a href="fieldwork_zh.html">在田野 </a>
-      <a href="cv_zh.html">个人简历  </a>
-      <a href="index.html" class="lang-btn">🇬🇧 EN </a>
+    <main id="main-content" tabindex="-1">
+      <header class="hero" aria-labelledby="page-title">
+        <h1 id="page-title"><span class="hero-greeting">你好，我是 </span><span class="hero-name">Justine。</span></h1>
+        <div class="hero-copy">
+          <p>目前在比利时鲁汶大学攻读人工智能高级硕士，此前分别学习过经济学和社会文化人类学。</p>
+          <p>我的经历横跨定量分析、田野研究和商业实践。最近，我开始探索人工智能在研究和实际工作中的应用，也希望将不同学科的方法带入更具体的商业与技术问题。</p>
+          <p>这个网站记录了我参与过的项目、工作经历，以及一些工作之外的兴趣与探索。</p>
+          <p class="action-links"><a class="button" href="projects_zh.html">查看项目</a> <span class="link-separator" aria-hidden="true">&middot;</span> <a class="button button-secondary" href="cv_zh.html">查看简历</a> <span class="link-separator" aria-hidden="true">&middot;</span> <a href="mailto:siting_jia@163.com">联系我</a></p>
+        </div>
+      </header>
 
-    </nav>
+      <section class="home-work" aria-labelledby="selected-work">
+        <h2 id="selected-work">代表项目</h2>
+        <div class="project-grid">
+          <article class="card project-card project-card--featured">
+            <p class="project-category">AI 工具</p>
+            <h3><a href="projects_zh.html#ethnocoder">EthnoCoder：AI 辅助定性编码工具</a></h3>
+            <p>使用 Python 和 Streamlit 开发原型，由大语言模型为研究材料提供编码建议，再由研究者审核、修改并作出最终判断。</p>
+          </article>
+          <article class="card project-card">
+            <p class="project-category">商业方案</p>
+            <h3><a href="projects_zh.html#banking-strategy">波波小镇：数字化客户互动方案</a></h3>
+            <p>作为四人团队的一员，为宁波银行练习生挑战赛共同设计方案与演示原型，获得全国总决赛季军。</p>
+          </article>
+          <article class="card project-card">
+            <p class="project-category">数据分析</p>
+            <h3><a href="projects_zh.html#quantitative-analysis">从法律文本到定量研究数据</a></h3>
+            <p>使用 Python 和正则表达式处理约 30,000 份法律判决书，为经济学本科论文构建省级面板数据集。</p>
+          </article>
+        </div>
+      </section>
 
-    <h1> 救生艇</h1>
-
-    <p>我是一个人类学研究牲，正在试图脱离清澈不愚蠢的学生身份（谁能给我一个工作...）。目前，我正在<strong>KU Leuven（鲁汶大学）</strong>攻读社会与文化人类学硕士，曾在<strong>Lund University（隆德大学）</strong>进行Erasmus交换学习。</p>
-
-    <h2>从数据到田野</h2>
-    <p>我之前学习经济学，但我觉得模型、回归分析脱离了复杂真实世界的叙事，于是通过人类学的窗口努力与世界和解中，但是目前也对人类学有点学够了。</p>
-
-    <h2>我现在在做什么</h2>
-    <p>我的硕士论文研究聚焦于人类与动物的关系，特别是哈萨克牧民及其马匹如何在中哈边境地区应对现代化和国家政策的影响。我做过一些沉浸式的民族志田野调查。</p>
-
-    <h2>关于我的更多</h2>
-    <div class="card">
-      <ul>
-        <li><strong>技能：</strong>STATA（忘光了），写田野笔记（大多在抱怨）。</li>
-        <li><strong>语言：</strong>duolingo爱好者，中文英语混淆中，正在学习法语（A2），哈萨克语只会问好、谢谢、吃饱了。。</li>
-        <li><strong>热爱：</strong>我喜欢骑马，喜欢K-pop（只喜欢<strong>女宝</strong>）。</li>
-        <li><strong>爱好：</strong>我喜欢唱歌、穷游和读书（不得不读）。</li>
-        <li><strong>牧场之外：</strong>我研究过比利时的堕胎叙事。</li>
-      </ul>
-    </div>
+      <section class="home-experience" aria-labelledby="home-experience">
+        <h2 id="home-experience">工作与组织经历</h2>
+        <p>我的经历包括在 Tuspark Belgium 处理行政与财务资料、在 PalmPay 参与招聘工作，以及担任大学清唱团负责人。</p>
+        <p class="action-links"><a href="experience_zh.html">了解我的经历</a> <span class="link-separator" aria-hidden="true">&middot;</span> <a href="about_zh.html">了解我的背景</a></p>
+      </section>
+    </main>
   </body>
 </html>

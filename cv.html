@@ -1,147 +1,79 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-    <title>Siting's Anthropology Page</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV | Justine's Portfolio</title>
 
-    <style>
-      .card {
-        background-color: white;
-        padding: 20px;
-        border-left: 5px solid #4a5d23;
-        margin-top: 20px;
-      }
-      
-      body {
-        font-family: Georgia, serif;
-        background-color: #f5f1e8;
-        color: #333;
-        max-width: 700px;
-        margin: 50px auto;
-        line-height: 1.6;
-      }
-
-      h1 {
-        color: #4a5d23;
-        font-size: 36px;
-      }
-
-      h2 {
-        margin-top: 40px;
-        color: #7a6f5a;
-      }
-
-      p {
-        font-size: 18px;
-      }
-
-      /* 导航栏的整体样式 */
-      .navbar {
-        background-color: #4a5d23; /* 使用你原本的主题橄榄绿 */
-        padding: 15px 20px;        /* 上下15像素，左右20像素的内边距 */
-        border-radius: 8px;        /* 让边角变得圆润一点，没那么死板 */
-        margin-bottom: 30px;       /* 和下面的标题拉开一点距离 */
-        display: flex;             /* 这是一个魔法属性，能让里面的东西自动横向排列 */
-        gap: 20px;                 /* 让每个链接之间空出20像素的距离 */
-      }
-
-      /* 导航栏里面链接的样式 */
-      .navbar a {
-        color: white;              /* 文字变成白色，在绿底上更清晰 */
-        text-decoration: none;     /* 去掉默认的下划线 */
-        font-weight: bold;         /* 字体加粗 */
-        border-bottom: none;       /* 去掉我们之前给普通链接加的虚线 */
-      }
-
-      /* 当鼠标悬浮在链接上时的效果 */
-      .navbar a:hover {
-        color: #e0d8c3;            /* 鼠标放上去时，变成淡淡的浅米色 */
-      }
-
-      /* 把语言切换按钮推到导航栏的最右边 */
-      .lang-btn {
-        margin-left: auto; 
-        background-color: #f5f1e8; /* 米白色背景 */
-        color: #4a5d23 !important; /* 绿色文字 */
-        padding: 2px 10px;         /* 让它看起来像个按钮 */
-        border-radius: 4px;        /* 圆角 */
-      }
-      
-      .lang-btn:hover {
-        background-color: #e0d8c3; /* 鼠标放上去变暗一点 */
-      }
-
-      /* 添加响应式设计 */
-      @media (max-width: 768px) {
-        body {
-          margin: 20px;
-          max-width: 100%;
-        }
-
-        h1 {
-          font-size: 28px;
-        }
-
-        p {
-          font-size: 16px;
-        }
-
-        .navbar {
-          flex-direction: column;
-          gap: 10px;
-        }
-      }
-
-    </style>
+    <link rel="stylesheet" href="styles.css">
 
   </head>
 
-  <body>
-    <nav class="navbar">
-      
-      <a href="index.html">About Me </a>
-      <a href="research.html">Research </a>
-      <a href="fieldwork.html">Fieldwork </a>
-      <a href="cv.html">CV  </a>
-      <a href="index_zh.html" class="lang-btn">🇨🇳 中文</a>
+  <body class="cv-page">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <a class="wordmark" href="index.html">Justine</a>
+      <nav class="navbar" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="experience.html">Experience</a>
+        <a href="about.html">About</a>
+        <a href="cv.html" class="active" aria-current="page">CV</a>
+        <a href="cv_zh.html" class="lang-btn" lang="zh-CN" hreflang="zh-CN">中文</a>
+      </nav>
+    </header>
 
-    </nav>
+    <main id="main-content" tabindex="-1">
+      <header class="page-intro">
+        <h1>CV</h1>
+        <p>Education, selected experience, and skills across AI, research, and operations. Visit <a href="projects.html">Projects</a> for detailed examples of my work.</p>
+      </header>
 
-    <h1>Curriculum Vitae</h1>
-    
-    <div class="card" style="border-left-color: #7a6f5a; background-color: #fcfbf9;">
-      <h2>Contact Information</h2>
-      <p>📍 <strong>Location:</strong> Leuven, Belgium </p>
-      <p>✉️ <strong>Email:</strong> <a href="mailto:siting.jia@student.kuleuven.be">siting.jia@student.kuleuven.be</a> </p>
-      <p><em>* For a full version of my CV (including detailed transcripts and references), please feel free to contact me via email.</em></p>
-    </div>
+      <div class="cv-layout">
+        <aside class="card contact-card">
+          <h2>Contact</h2>
+          <p><strong>Justine</strong> &middot; Belgium</p>
+          <p><a href="mailto:siting_jia@163.com">siting_jia@163.com</a></p>
+          <p>For a role-specific CV, please <a href="mailto:siting_jia@163.com?subject=CV%20request">contact me by email</a>.</p>
+        </aside>
+        <div class="cv-content">
 
-    <h2>Education</h2>
-    
-    <ul>
-      <li>
-        <strong>KU Leuven, Belgium</strong>  <br>
-        MA in Social and Cultural Anthropology <em>(Sep. 2024 - Jun. 2026)</em>  <br>
-          
-      </li>
-      <br>
-      <li>
-        <strong>Lund University, Sweden</strong>  <br>
-        Erasmus Exchange Student <em>(Aug. 2025 - Jan. 2026)</em> 
-      </li>
-      <br>
-      <li>
-        <strong>Zhejiang University, China</strong> <br>
-        Bachelor of Economics <em>(Sep. 2020 - Jun. 2024)</em>  <br> 
-      </li>
-    </ul>
+          <h2>Education</h2>
+          <ul class="education-list">
+            <li><strong>KU Leuven, Belgium</strong><br>Advanced Master's in Artificial Intelligence &mdash; Speech and Language Technology<br><em>September 2026 &ndash; expected completion 2027</em></li>
+            <li><strong>KU Leuven, Belgium</strong><br>MA in Social and Cultural Anthropology<br><em>September 2024 &ndash; September 2026</em></li>
+            <li><strong>Lund University, Sweden</strong><br>Erasmus Exchange<br><em>August 2025 &ndash; January 2026</em></li>
+            <li><strong>Zhejiang University, China</strong><br>Bachelor of Economics<br><em>September 2020 &ndash; July 2024</em></li>
+          </ul>
 
-    <h2>Languages & Skills</h2>
-    <ul>
-      <li><strong>Languages:</strong> Mandarin (Native), English (Fluent), French (A2) </li>
-      <li><strong>Technical:</strong> Python, STATA, Large-scale data extraction </li>
-      <li><strong>Methods:</strong> Multi-sited Ethnography, Participant Observation, Reflexive Journaling </li>
-    </ul>
+          <h2>Selected Experience</h2>
+          <ul>
+            <li><strong>Tuspark Belgium:</strong> Administrative Assistant, student employment &mdash; May 2026 to present; scheduled end 31 October 2026.</li>
+            <li><strong>PalmPay:</strong> Human Resources Intern &mdash; August 2023 to April 2024.</li>
+            <li><strong>Bank of Ningbo Trainee Challenge:</strong> Core team member; third place in the national final &mdash; May to August 2022.</li>
+            <li><strong>ZJU Student MOC A Cappella Club:</strong> President and Coordinator &mdash; 2022 to 2023.</li>
+            <li><strong>WAU Congress:</strong> Oral presentation in English &mdash; November 2025.</li>
+          </ul>
+          <p><a href="experience.html">Read responsibilities and contributions</a></p>
 
-   
-    </body>
+          <h2>Selected Projects</h2>
+          <ul>
+            <li><a href="projects.html#ethnocoder">EthnoCoder</a> &mdash; AI-assisted qualitative coding prototype, March to September 2026.</li>
+            <li><a href="projects.html#banking-strategy">Bobo Town</a> &mdash; digital customer engagement proposal and demo.</li>
+            <li><a href="projects.html#quantitative-analysis">Bride price and female education</a> &mdash; text processing and panel-data analysis.</li>
+            <li><a href="projects.html#field-research">Human-horse relations and pastoral change</a> &mdash; three months of ethnographic fieldwork.</li>
+          </ul>
+
+          <h2>Skills &amp; Languages</h2>
+          <ul>
+            <li><strong>Programming:</strong> Python for basic programming, text processing, regular expressions, API calls, descriptive statistics, and visualisation.</li>
+            <li><strong>AI applications:</strong> LLM API integration, multi-step prompting, structured JSON outputs, Streamlit, and AI-assisted prototyping.</li>
+            <li><strong>Analysis and reporting:</strong> Excel (VLOOKUP and reporting), Stata, and panel-data analysis.</li>
+            <li><strong>Research methods:</strong> Qualitative interviewing, participant observation, thematic analysis, document research, and quantitative analysis.</li>
+            <li><strong>Languages:</strong> Mandarin (native), English (professional working proficiency), French (A2).</li>
+          </ul>
+        </div>
+      </div>
+    </main>
+  </body>
 </html>

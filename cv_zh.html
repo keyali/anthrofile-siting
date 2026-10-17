@@ -1,145 +1,76 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-CN">
   <head>
-    <title>Siting's Anthropology Page</title>
-
-    <style>
-      .card {
-        background-color: white;
-        padding: 20px;
-        border-left: 5px solid #4a5d23;
-        margin-top: 20px;
-      }
-      
-      body {
-        font-family: Georgia, serif;
-        background-color: #f5f1e8;
-        color: #333;
-        max-width: 700px;
-        margin: 50px auto;
-        line-height: 1.6;
-      }
-
-      h1 {
-        color: #4a5d23;
-        font-size: 36px;
-      }
-
-      h2 {
-        margin-top: 40px;
-        color: #7a6f5a;
-      }
-
-      p {
-        font-size: 18px;
-      }
-
-      /* 导航栏的整体样式 */
-      .navbar {
-        background-color: #4a5d23; /* 使用你原本的主题橄榄绿 */
-        padding: 15px 20px;        /* 上下15像素，左右20像素的内边距 */
-        border-radius: 8px;        /* 让边角变得圆润一点，没那么死板 */
-        margin-bottom: 30px;       /* 和下面的标题拉开一点距离 */
-        display: flex;             /* 这是一个魔法属性，能让里面的东西自动横向排列 */
-        gap: 20px;                 /* 让每个链接之间空出20像素的距离 */
-      }
-
-      /* 导航栏里面链接的样式 */
-      .navbar a {
-        color: white;              /* 文字变成白色，在绿底上更清晰 */
-        text-decoration: none;     /* 去掉默认的下划线 */
-        font-weight: bold;         /* 字体加粗 */
-        border-bottom: none;       /* 去掉我们之前给普通链接加的虚线 */
-      }
-
-      /* 当鼠标悬浮在链接上时的效果 */
-      .navbar a:hover {
-        color: #e0d8c3;            /* 鼠标放上去时，变成淡淡的浅米色 */
-      }
-
-      /* 把语言切换按钮推到导航栏的最右边 */
-      .lang-btn {
-        margin-left: auto; 
-        background-color: #f5f1e8; /* 米白色背景 */
-        color: #4a5d23 !important; /* 绿色文字 */
-        padding: 2px 10px;         /* 让它看起来像个按钮 */
-        border-radius: 4px;        /* 圆角 */
-      }
-      
-      .lang-btn:hover {
-        background-color: #e0d8c3; /* 鼠标放上去变暗一点 */
-      }
-
-      /* 添加响应式设计 */
-      @media (max-width: 768px) {
-        body {
-          margin: 20px;
-          max-width: 100%;
-        }
-
-        h1 {
-          font-size: 28px;
-        }
-
-        p {
-          font-size: 16px;
-        }
-
-        .navbar {
-          flex-direction: column;
-          gap: 10px;
-        }
-      }
-
-    </style>
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>简历 | Justine 的个人作品集</title>
+    <link rel="stylesheet" href="styles.css">
   </head>
+  <body class="cv-page">
+    <a class="skip-link" href="#main-content">跳转到正文</a>
+    <header class="site-header">
+      <a class="wordmark" href="index_zh.html">Justine</a>
+      <nav class="navbar" aria-label="主导航">
+        <a href="index_zh.html">首页</a>
+        <a href="projects_zh.html">项目</a>
+        <a href="experience_zh.html">经历</a>
+        <a href="about_zh.html">关于我</a>
+        <a href="cv_zh.html" class="active" aria-current="page">简历</a>
+        <a href="cv.html" class="lang-btn" lang="en" hreflang="en">EN</a>
+      </nav>
+    </header>
 
-  <body>
-    <nav class="navbar">
-      
-      <a href="index_zh.html">关于我 </a>
-      <a href="research_zh.html">一些小小的研究 </a>
-      <a href="fieldwork_zh.html">在田野 </a>
-      <a href="cv_zh.html">个人简历  </a>
-      <a href="index.html" class="lang-btn">🇬🇧 EN</a>
+    <main id="main-content" tabindex="-1">
+      <header class="page-intro">
+        <h1>简历</h1>
+        <p>这里列出我的教育背景、主要经历，以及 AI、研究和运营方面的技能。具体项目见<a href="projects_zh.html">项目页</a>。</p>
+      </header>
 
-    </nav>
+      <div class="cv-layout">
+        <aside class="card contact-card">
+          <h2>联系方式</h2>
+          <p><strong>Justine</strong> · 比利时</p>
+          <p><a href="mailto:siting_jia@163.com">siting_jia@163.com</a></p>
+          <p>如需适合具体岗位的简历版本，请<a href="mailto:siting_jia@163.com?subject=CV%20request">通过邮箱联系我</a>。</p>
+        </aside>
+        <div class="cv-content">
 
-    <h1>个人简历</h1>
-    
-    <div class="card" style="border-left-color: #7a6f5a; background-color: #fcfbf9;">
-      <h2>联系方式</h2>
-      <p>📍 <strong>所在地：</strong> 比利时鲁汶 </p>
-      <p>✉️ <strong>邮箱：</strong> <a href="mailto:siting.jia@student.kuleuven.be">siting.jia@student.kuleuven.be</a> </p>
-      <p><em>* 如需完整版本的简历（包括详细成绩单和推荐信），请通过邮箱联系我。</em></p>
-    </div>
+          <h2>教育背景</h2>
+          <ul class="education-list">
+            <li><strong>比利时鲁汶大学</strong><br>人工智能高级硕士 · 语音与语言技术方向<br><em>2026 年 9 月入学，预计 2027 年完成</em></li>
+            <li><strong>比利时鲁汶大学</strong><br>社会与文化人类学硕士<br><em>2024 年 9 月–2026 年 9 月</em></li>
+            <li><strong>瑞典隆德大学</strong><br>Erasmus 交换<br><em>2025 年 8 月–2026 年 1 月</em></li>
+            <li><strong>中国浙江大学</strong><br>经济学学士<br><em>2020 年 9 月–2024 年 7 月</em></li>
+          </ul>
 
-    <h2>教育背景</h2>
+          <h2>主要经历</h2>
+          <ul>
+            <li><strong>Tuspark Belgium：</strong>行政助理（学生雇员），2026 年 5 月至今；计划于 2026 年 10 月 31 日结束。</li>
+            <li><strong>PalmPay：</strong>人力资源实习生，2023 年 8 月–2024 年 4 月。</li>
+            <li><strong>宁波银行练习生挑战赛：</strong>核心团队成员，全国总决赛季军，2022 年 5–8 月。</li>
+            <li><strong>浙江大学学生 MOC 清唱团：</strong>团长与活动统筹，2022–2023 年。</li>
+            <li><strong>WAU 大会：</strong>英文口头报告，2025 年 11 月。</li>
+          </ul>
+          <p><a href="experience_zh.html">查看具体职责与贡献</a></p>
 
-    <ul>
-      <li>
-        <strong>比利时鲁汶大学</strong>  <br>
-        社会与文化人类学硕士 <em>（2024年9月 - 2026年6月）</em>  <br>
-      </li>
-      <br>
-      <li>
-        <strong>瑞典隆德大学</strong>  <br>
-        Erasmus交换生 <em>（2025年8月 - 2026年1月）</em> 
-      </li>
-      <br>
-      <li>
-        <strong>中国浙江大学</strong> <br>
-        经济学学士 <em>（2020年9月 - 2024年6月）</em>  <br> 
-      </li>
-    </ul>
+          <h2>代表项目</h2>
+          <ul>
+            <li><a href="projects_zh.html#ethnocoder">EthnoCoder</a>：AI 辅助定性编码原型，2026 年 3–9 月。</li>
+            <li><a href="projects_zh.html#banking-strategy">波波小镇</a>：数字化客户互动方案与演示原型。</li>
+            <li><a href="projects_zh.html#quantitative-analysis">彩礼与女性受教育程度</a>：文本处理与面板数据分析。</li>
+            <li><a href="projects_zh.html#field-research">人马关系与牧业变迁</a>：三个月的民族志田野研究。</li>
+          </ul>
 
-    <h2>语言与技能</h2>
-    <ul>
-      <li><strong>语言：</strong> 普通话（母语）、英语（流利）、法语（A2） </li>
-      <li><strong>技术：</strong> Python、STATA、大规模数据提取 </li>
-      <li><strong>方法：</strong> 多点民族志、参与式观察、反思性记录 </li>
-    </ul>
-   
-    </body>
+          <h2>技能与语言</h2>
+          <ul>
+            <li><strong>编程：</strong>Python 基础编程、文本处理、正则表达式、API 调用、描述性统计与可视化。</li>
+            <li><strong>AI 应用：</strong>大语言模型 API 集成、多步骤提示词、结构化 JSON 输出、Streamlit 和 AI 辅助原型开发。</li>
+            <li><strong>分析与报告：</strong>Excel（VLOOKUP、报表制作）、Stata、面板数据分析。</li>
+            <li><strong>研究方法：</strong>定性访谈、参与式观察、主题分析、文献研究与定量分析。</li>
+            <li><strong>语言：</strong>中文（母语）、英语（工作语言）、法语（A2）。</li>
+          </ul>
+        </div>
+      </div>
+    </main>
+  </body>
 </html>

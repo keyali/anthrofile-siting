@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>项目 | Justine 的个人作品集</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="projects-page">
+    <a class="skip-link" href="#main-content">跳转到正文</a>
+    <header class="site-header">
+      <a class="wordmark" href="index_zh.html">Justine</a>
+      <nav class="navbar" aria-label="主导航">
+        <a href="index_zh.html">首页</a>
+        <a href="projects_zh.html" class="active" aria-current="page">项目</a>
+        <a href="experience_zh.html">经历</a>
+        <a href="about_zh.html">关于我</a>
+        <a href="cv_zh.html">简历</a>
+        <a href="projects.html" class="lang-btn" lang="en" hreflang="en">EN</a>
+      </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <header class="page-intro">
+        <h1>项目</h1>
+        <p>这里汇集了我在 AI 辅助工具、商业策略、数据分析和定性研究方面的项目，介绍各项目关注的问题、我的具体贡献和成果。</p>
+      </header>
+      <p class="jump-links"><a href="#ethnocoder">AI 工具</a> <span class="link-separator" aria-hidden="true">&middot;</span> <a href="#banking-strategy">商业方案</a> <span class="link-separator" aria-hidden="true">&middot;</span> <a href="#quantitative-analysis">数据分析</a> <span class="link-separator" aria-hidden="true">&middot;</span> <a href="#field-research">田野研究</a> <span class="link-separator" aria-hidden="true">&middot;</span> <a href="#overseas-expansion">商业访谈</a></p>
+
+      <div class="project-grid">
+        <section class="card project-card" id="ethnocoder">
+          <h2>EthnoCoder：AI 辅助定性编码工具</h2>
+          <p class="project-meta"><strong>个人项目</strong> | 原型开发：2026 年 3–9 月</p>
+          <p><strong>问题：</strong>对访谈材料和田野笔记进行开放式编码较为耗时，AI 生成的解释也需要研究者仔细核对。</p>
+          <ul>
+            <li><strong>用户研究：</strong>访谈定性研究者，了解编码流程并明确工具的设计需求。</li>
+            <li><strong>开发：</strong>使用 Python 接入 DeepSeek API，并使用 Streamlit 搭建网页界面。</li>
+            <li><strong>流程：</strong>设计多步骤提示词，以结构化 JSON 格式输出编码建议，供研究者审核和修改。</li>
+            <li><strong>产出：</strong>完成可运行的 AI 辅助定性编码原型，由研究者审核编码建议并作出最终判断。</li>
+          </ul>
+          <p><strong>工具：</strong>Python、Streamlit、大语言模型 API、提示词设计、JSON。</p>
+          <p><strong>后续计划：</strong>进一步优化原型。</p>
+        </section>
+
+        <section class="card project-card" id="banking-strategy">
+          <h2>波波小镇：数字化客户互动方案</h2>
+          <p class="project-meta"><strong>宁波银行练习生挑战赛 · 核心团队成员</strong><br>2022 年 5–8 月 · 全国总决赛季军</p>
+          <p><strong>问题：</strong>银行如何结合数字化体验与线上线下推广，吸引年轻客户参与？</p>
+          <ul>
+            <li><strong>贡献：</strong>作为四人团队的一员，共同设计方案与演示原型，将元宇宙主题小镇、客户推荐奖励和线上社群结合起来。</li>
+            <li><strong>业务考量：</strong>在银行总部学习期间，结合现有 App、小程序的功能和业务需求完善方案。</li>
+            <li><strong>产出：</strong>完成涵盖客户体验设计与推广方式的竞赛方案及演示原型。</li>
+          </ul>
+          <p>该项目是竞赛中的概念方案，获客和客户参与目标尚未经实际业务验证。</p>
+        </section>
+
+        <section class="card project-card" id="quantitative-analysis">
+          <h2>彩礼与女性受教育程度</h2>
+          <p class="project-meta"><strong>浙江大学本科毕业论文</strong> | 2023 年 9 月–2024 年 5 月</p>
+          <p><strong>问题：</strong>中国女性平均受教育年限与彩礼水平之间有怎样的关系？</p>
+          <ul>
+            <li><strong>数据：</strong>处理约 30,000 份来自中国裁判文书网的法律判决书（2017–2021 年），使用 Python 和正则表达式从非结构化文本中提取彩礼金额。</li>
+            <li><strong>分析：</strong>运用面板数据计量模型，研究受教育程度与彩礼水平之间的关系。</li>
+            <li><strong>产出：</strong>计算省级彩礼指标、构建面板数据集，进行描述性统计，并用图表呈现数据分布和变化趋势。</li>
+          </ul>
+        </section>
+
+        <section class="card project-card" id="field-research">
+          <h2>人马关系与牧业变迁</h2>
+          <p class="project-meta"><strong>鲁汶大学硕士论文研究</strong></p>
+          <p><strong>问题：</strong>中哈边境地区的哈萨克牧民及其马匹如何应对牧业生活的变化？</p>
+          <ul>
+            <li><strong>田野：</strong>开展了三个月的沉浸式民族志研究。</li>
+            <li><strong>范围：</strong>在牧场、市场及行政机构等场所开展研究，包括冬窝子和国营马场。</li>
+            <li><strong>重点：</strong>关注马匹经济价值之外的人马关系，以马匹经济为切入点理解文化韧性。</li>
+            <li><strong>方法：</strong>多点民族志、参与式观察和反思性田野笔记。</li>
+          </ul>
+          <p><a href="fieldwork_zh.html">阅读田野笔记与反思</a></p>
+        </section>
+
+        <section class="card project-card" id="qualitative-research">
+          <h2>比利时的堕胎经历研究</h2>
+          <p class="project-meta"><strong>鲁汶大学课程项目</strong> | 2024 年 9 月–2025 年 1 月</p>
+          <p><strong>问题：</strong>社会环境和获得医疗服务的难易程度，如何影响人们的堕胎经历及其讲述方式？</p>
+          <ul>
+            <li><strong>研究：</strong>通过深度访谈与参与式观察，了解个人经历及生育自主权。</li>
+            <li><strong>场景：</strong>通过与当地生殖健康诊所接触，了解人们获得相关服务时面临的结构性障碍。</li>
+            <li><strong>方法：</strong>定性访谈与参与式观察。</li>
+          </ul>
+        </section>
+
+        <section class="card project-card" id="overseas-expansion">
+          <h2>中国企业出海访谈研究</h2>
+          <p class="project-meta"><strong>浙江大学人类学课程项目</strong> | 2023 年 3–5 月</p>
+          <p><strong>问题：</strong>企业和金融中介如何理解海外机会，并回应客户的预期？</p>
+          <ul>
+            <li><strong>角色：</strong>在四人团队中牵头开展小型访谈项目，并亲自对某财富管理公司的浙江分支机构进行三次访谈。</li>
+            <li><strong>研究：</strong>考察该机构如何平衡境内外资产配置策略，以及如何理解客户对不同市场的信任。</li>
+            <li><strong>产出：</strong>共同撰写研究报告、制作演示文稿并录制项目汇报视频，梳理访谈材料，归纳研究发现。</li>
+          </ul>
+        </section>
+      </div>
+
+      <section class="related-links">
+        <h2>相关材料</h2>
+        <p><a href="experience_zh.html#conference-research">会议报告与 DOI</a> &middot; <a href="research_zh.html">研究概览</a></p>
+      </section>
+    </main>
+  </body>
+</html>
